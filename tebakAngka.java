@@ -14,13 +14,27 @@ public class tebakAngka {
             System.out.print("Tebakan Anda: ");
             tebakAngka = input.nextInt();
             
-            if (tebakAngka > angkaBenar){
-                System.out.println("Tebakan Terlalu Rendah");
+            //Tinggi
+            if (tebakAngka >= 68 && tebakAngka <= 75){
+                System.out.println("Tebakan Mendekati");
                 System.out.println("===========================");
-            } else if (tebakAngka < angkaBenar){
+            } else if (tebakAngka > angkaBenar){
                 System.out.println("Tebakan Terlalu Tinggi");
                 System.out.println("===========================");
-            } else {
+            }
+
+            //Rendah
+            else if (tebakAngka <=66  && tebakAngka >=59){
+                System.out.println("Tebakan Mendekati");
+                System.out.println("===========================");
+            }
+            else if (tebakAngka < angkaBenar){
+                System.out.println("Tebakan Terlalu Rendah");
+                System.out.println("===========================");
+            }
+            
+            //Benar
+            else {
                 System.out.println("Selamat Tebakan anda Benar");
                 System.out.println("===========================");
             }
